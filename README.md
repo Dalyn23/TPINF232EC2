@@ -1,2 +1,20 @@
-# TPINF232EC2
-Plateforme Smart City d'analyse de la qualité de vie urbaine. Collecte, analyse descriptive complète (régression, ACP, K-Means) et visualisations interactives de données villes. Flask + SQLite + Chart.js/Plotly. TP INF 232 – DONGMO NGUEMO GEROME (23V2130) – Enseignant: Dr NDOM.
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/1bb7eaa8-f5d7-47ce-a841-ee0a1d4990cb
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

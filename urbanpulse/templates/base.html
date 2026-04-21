@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TPINF232 EC2 Analytics</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <!-- Fonts & Chart Libraries -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+</head>
+<body>
+    <nav class="navbar text-white p-4 flex justify-between items-center fixed top-0 w-full z-50">
+        <a href="/" class="logo font-bold text-2xl tracking-tighter">🏙️ TPINF232 EC2</a>
+        <div class="links space-x-4">
+            <a href="/">Accueil</a>
+            <a href="/collect">Collecte</a>
+            <a href="/import">Import</a>
+            <a href="/dashboard">Dashboard</a>
+            <a href="/analysis">Analyse</a>
+            <a href="/about">À Propos</a>
+        </div>
+    </nav>
+    <main class="container mx-auto mt-24 p-4 min-h-screen">
+        {% block content %}{% endblock %}
+    </main>
+    <footer class="text-center p-8 mt-20 border-t border-white/10">
+        <p>TP INF 232 Analyse de données 2026 | DONGMO NGUEMO GEROME</p>
+    </footer>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
